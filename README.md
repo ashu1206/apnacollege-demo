@@ -1,2 +1,3 @@
-# apanacollege-demo
-This is my Git Repository 
+# apnacollege-demo
+This is my Git Repository.
+Author - Ashutosh Shukla
